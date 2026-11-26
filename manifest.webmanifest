@@ -1,8 +1,8 @@
 {
-  "name": "GDGSJC",
-  "short_name": "GDGSJC",
-  "theme_color": "#1976d2",
-  "background_color": "#fafafa",
+  "name": "GDG São José dos Campos",
+  "short_name": "GDG SJC",
+  "theme_color": "#1a56db",
+  "background_color": "#f7f6f2",
   "display": "standalone",
   "scope": "/",
   "start_url": "/",
